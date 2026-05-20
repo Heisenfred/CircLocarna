@@ -1,0 +1,40 @@
+## Efficient alignment for seq1_len20 vs Abwandlung
+
+Sequence 1:
+GAAUCUACCACUCUUGCUGG
+
+Sequence 2:
+CUCAUGCUGGGGGUCUACCA
+
+Best a_2D:
+10
+
+Best score 2D:
+850
+
+Best score 4D:
+0
+
+RNA Sequence 1:
+GAAUCUACCACUCUUGCUGG
+
+Rotated RNA Sequence 2:
+GGGUCUACCACUCAUGCUGG
+
+Alignment:
+
+--- LocARNA-style Alignment ---
+Alignment Length: 20
+-----------------------------------------------------------------------------------------------
+Seq1: 1     GAAUCUACCACUCUUGCUGG
+Seq2: 1     GGGUCUACCACUCAUGCUGG
+Structure:  ....................
+
+-----------------------------------------------------------------------------------------------
+
+Execution Time:
+0.9777954169985605
+Time per rotation:
+0.006481167001766153, 0.013303208001161693, 0.013192291000450496, 0.01343658299811068, 0.01386600000114413, 0.013140499999281019, 0.012995917000807822, 0.013555375000578351, 0.013269834002130665, 0.013251292002678383, 0.013099250001687324, 0.013456249998853309, 0.01316933400084963, 0.013042834001680603, 0.01305783299903851, 0.013159707999875536, 0.01311024999813526, 0.013289458998769987, 0.013123750002705492
+Average Time: 
+0.013251092667107715
